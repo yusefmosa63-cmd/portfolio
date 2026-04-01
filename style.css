@@ -1,0 +1,46 @@
+body {
+    transition: background-color 0.3s, color 0.3s;
+}
+.glass-effect {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+.dark .glass-effect {
+    background: rgba(15, 23, 42, 0.8);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+.nav-link {
+    position: relative;
+}    
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(to right, #6366f1, #a855f7);
+    transition: width 0.3s ease;
+}
+.nav-link:hover::after, .active-nav::after {
+    width: 100%;
+}
+
+.active-nav {
+    color: #6366f1 !important;
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+.dark ::-webkit-scrollbar-track {
+    background: #0f172a;
+}
+::-webkit-scrollbar-thumb {
+    border-radius: 10px;
+    background: #6366f1;
+}

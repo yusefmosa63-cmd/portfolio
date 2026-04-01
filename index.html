@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yousef Mousa | Web Developer</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-white text-slate-900 dark:bg-darker dark:text-white overflow-x-hidden font-sans">
+    <!-- Navbar -->
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 py-4">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <div class="text-2xl font-black tracking-wider bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary">
+                <i class="fa-solid fa-code me-2"></i>PORTFOLIO
+            </div>
+            <!-- nav -->
+            <ul class="hidden md:flex space-x-8 font-semibold">
+                <li><a href="#home" class="nav-link text-slate-600 dark:text-gray-300 hover:text-primary transition duration-300 active-nav">Home</a></li>
+                <li><a href="#about" class="nav-link text-slate-600 dark:text-gray-300 hover:text-primary transition duration-300">About</a></li>
+                <li><a href="skills.html" class="nav-link text-slate-600 dark:text-gray-300 hover:text-primary transition duration-300">Skills</a></li>
+                <li><a href="projects.html" class="nav-link text-slate-600 dark:text-gray-300 hover:text-primary transition duration-300">Projects</a></li>
+                <li><a href="contact.html" class="nav-link text-slate-600 dark:text-gray-300 hover:text-primary transition duration-300">Contact</a></li>
+            </ul>
+            <div class="flex items-center gap-4">
+                <button id="theme-toggle" class="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-yellow-500 dark:text-blue-400 hover:ring-2 ring-primary transition-all">
+                    <i id="theme-icon" class="fa-solid fa-moon"></i>
+                </button>
+
+                <!-- contact Button -->
+                <a href="#contact" class="hidden md:block bg-gradient-to-r from-primary to-secondary hover:shadow-indigo-500/50 text-white font-bold py-2 px-6 rounded-full shadow-lg transform hover:scale-105 transition duration-300">
+                    Hire Me <i class="fa-solid fa-paper-plane ms-2"></i>
+                </a>
+
+                <!-- Mobile Menu Toggle -->
+                <button id="menu-btn" class="md:hidden text-2xl focus:outline-none">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile nav -->
+        <div id="mobile-menu" class="hidden absolute top-full left-0 right-0 glass-effect bg-white dark:bg-dark p-5 flex-col space-y-4 text-center md:hidden border-b border-primary/20 shadow-xl">
+            <a href="#home" class="mobile-link block py-2 font-semibold">Home</a>
+            <a href="#about" class="mobile-link block py-2 font-semibold">About</a>
+            <a href="#skills" class="mobile-link block py-2 font-semibold">Skills</a>
+            <a href="#projects" class="mobile-link block py-2 font-semibold">Projects</a>
+            <a href="#contact" class="mobile-link block py-2 font-semibold">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center relative pt-20 px-6 text-center">
+        <div class="absolute inset-0 z-0 overflow-hidden">
+            <div class="absolute top-20 left-[10%] w-72 h-72 bg-purple-600 rounded-full filter blur-[120px] opacity-20"></div>
+            <div class="absolute bottom-20 right-[10%] w-72 h-72 bg-blue-600 rounded-full filter blur-[120px] opacity-20"></div>
+        </div>
+
+        <div class="z-10 max-w-4xl">
+            <span class="bg-primary/10 text-primary py-2 px-6 rounded-full text-sm md:text-lg font-bold tracking-wider mb-6 inline-block border border-primary/30">Welcome to my digital world</span>
+            <h1 class="text-5xl md:text-7xl font-black mb-6 leading-tight">
+                I'm <span class="bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary">Yousef Mousa</span> 
+                <br> Back and Front-Endy Developer
+            </h1>
+            <p class="text-slate-600 dark:text-gray-400 text-lg md:text-xl mb-10 max-w-2xl mx-auto leading-relaxed">
+                I turn complex ideas into clean code and fast, user-friendly web applications. Specializing in building modern and integrated web solutions.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                <a href="#projects" class="w-full sm:w-auto bg-primary hover:bg-indigo-700 text-white font-bold py-4 px-10 rounded-xl shadow-lg transform hover:-translate-y-1 transition duration-300">
+                    View My Work <i class="fa-solid fa-arrow-right ms-2"></i>
+                </a>
+                <a href="#contact" class="w-full sm:w-auto border border-slate-300 dark:border-gray-600 hover:border-primary text-slate-700 dark:text-white font-bold py-4 px-10 rounded-xl transition duration-300">
+                    Let's Talk
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-6 relative">
+        <div class="container mx-auto max-w-6xl">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="relative">
+                    <div class="absolute -top-4 -left-4 w-full h-full border-2 border-primary/30 rounded-xl z-0"></div>
+                    <div class="bg-white dark:bg-slate-900 p-8 rounded-xl z-10 relative shadow-2xl border border-slate-100 dark:border-white/5">
+                        <h3 class="text-2xl font-bold mb-4">Who am I?</h3>
+                        <p class="text-slate-600 dark:text-gray-300 leading-relaxed mb-6">
+                            I am a developer passionate about solving problems and building systems. I have been working in web development for Month.
+                        </p>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="bg-slate-50 dark:bg-slate-800/50 p-4 rounded-lg text-center border border-slate-100 dark:border-white/5">
+                                <span class="block text-3xl font-bold text-primary mb-1">+5</span>
+                                <span class="text-sm text-slate-500 dark:text-gray-400">Months Exp</span>
+                            </div>
+                            <div class="bg-slate-50 dark:bg-slate-800/50 p-4 rounded-lg text-center border border-slate-100 dark:border-white/5">
+                                <span class="block text-3xl font-bold text-secondary mb-1">+6</span>
+                                <span class="text-sm text-slate-500 dark:text-gray-400">Projects</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6 ">My passion is building software that changes reality</h2>
+                    <p class="text-slate-600 dark:text-gray-400 mb-6 leading-relaxed text-lg">
+                        I don't just write code; I care about User Experience (UX/UI), site speed, SEO standards, and clean code for easy future maintenance.
+                    </p>
+                    <ul class="space-y-3 text-slate-700 dark:text-gray-300">
+                        <li class="flex items-center"><i class="fa-solid fa-check-circle text-primary me-3"></i> Developing responsive & smooth UIs.</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check-circle text-primary me-3"></i> Building secure & robust Back-ends.</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check-circle text-primary me-3"></i> Professional database management.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 px-6 bg-slate-50 dark:bg-slate-900/30 relative">
+        <div class="container mx-auto max-w-6xl">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold">Languages & Technologies</h2>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <!-- Skill 1 -->
+                <div class="glass-effect p-8 rounded-2xl text-center hover:border-primary/50 transition duration-300 group shadow-lg">
+                    <div class="text-5xl mb-4 text-orange-500 group-hover:scale-110 transition-transform duration-300">
+                        <i class="fa-brands fa-html5"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">HTML5</h3>
+                    <div class="w-full bg-slate-200 dark:bg-gray-700 h-1.5 rounded-full mt-4">
+                        <div class="bg-orange-500 h-1.5 rounded-full" style="width: 95%"></div>
+                    </div>
+                </div>
+                <!-- Skill 2 -->
+                <div class="glass-effect p-8 rounded-2xl text-center hover:border-primary/50 transition duration-300 group shadow-lg">
+                    <div class="text-5xl mb-4 text-yellow-500 group-hover:scale-110 transition-transform duration-300">
+                        <i class="fa-brands fa-js"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">JavaScript</h3>
+                    <div class="w-full bg-slate-200 dark:bg-gray-700 h-1.5 rounded-full mt-4">
+                        <div class="bg-yellow-500 h-1.5 rounded-full" style="width: 90%"></div>
+                    </div>
+                </div>
+                <!-- Skill 3 -->
+                <div class="glass-effect p-8 rounded-2xl text-center hover:border-primary/50 transition duration-300 group shadow-lg">
+                    <div class="text-5xl mb-4 text-cyan-400 group-hover:scale-110 transition-transform duration-300">
+                        <i class="fa-brands fa-python"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">Python</h3>
+                    <div class="w-full bg-slate-200 dark:bg-gray-700 h-1.5 rounded-full mt-4">
+                        <div class="bg-cyan-400 h-1.5 rounded-full" style="width: 85%"></div>
+                    </div>
+                </div>
+                <!-- Skill 4 -->
+                <div class="glass-effect p-8 rounded-2xl text-center hover:border-primary/50 transition duration-300 group shadow-lg">
+                    <div class="text-5xl mb-4 text-green-500 group-hover:scale-110 transition-transform duration-300">
+                        <i class="fa-brands fa-c"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">C++</h3>
+                    <div class="w-full bg-slate-200 dark:bg-gray-700 h-1.5 rounded-full mt-4">
+                        <div class="bg-green-500 h-1.5 rounded-full" style="width: 80%"></div>
+                    </div>
+                </div>
+                <!-- Skill 5 -->
+                <div class="glass-effect p-8 rounded-2xl text-center hover:border-primary/50 transition duration-300 group shadow-lg">
+                    <div class="text-5xl mb-4 text-cyan-400 group-hover:scale-110 transition-transform duration-300">
+                        <i class="fa-brands fa-css3"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">Css</h3>
+                    <div class="w-full bg-slate-200 dark:bg-gray-700 h-1.5 rounded-full mt-4">
+                        <div class="bg-cyan-400 h-1.5 rounded-full" style="width: 85%"></div>
+                    </div>
+                </div>
+                <!-- Skill 6 -->
+                <div class="glass-effect p-8 rounded-2xl text-center hover:border-primary/50 transition duration-300 group shadow-lg">
+                    <div class="text-5xl mb-4 text-purple-600 group-hover:scale-110 transition-transform duration-300">
+                        <i class="fa-brands fa-bootstrap"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">Bootstrap</h3>
+                    <div class="w-full bg-slate-200 dark:bg-gray-700 h-1.5 rounded-full mt-4">
+                        <div class="bg-purple-600 h-1.5 rounded-full" style="width: 85%"></div>
+                    </div>
+                </div>
+                <!-- Skill 7 -->
+                <div class="glass-effect p-8 rounded-2xl text-center hover:border-primary/50 transition duration-300 group shadow-lg">
+                    <div class="text-5xl mb-4 text-purple-600 group-hover:scale-110 transition-transform duration-300">
+                        <i class="fa-brands fa-tailwind"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">tailwind</h3>
+                    <div class="w-full bg-slate-200 dark:bg-gray-700 h-1.5 rounded-full mt-4">
+                        <div class="bg-blue-600 h-1.5 rounded-full" style="width: 85%"></div>
+                    </div>
+                </div>
+                <!-- Skill 8 -->
+                <div class="glass-effect p-8 rounded-2xl text-center hover:border-primary/50 transition duration-300 group shadow-lg">
+                    <div class="text-5xl mb-4 text-gray-600 group-hover:scale-110 transition-transform duration-300">
+                        <i class="fa-brands fa-php"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">PHP</h3>
+                    <div class="w-full bg-slate-200 dark:bg-gray-700 h-1.5 rounded-full mt-4">
+                        <div class="bg-gray-600 h-1.5 rounded-full" style="width: 85%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 px-6">
+        <div class="container mx-auto max-w-6xl">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold">Latest Projects</h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Project Card 1 -->
+                <div class="bg-white dark:bg-slate-900/50 border border-slate-100 dark:border-white/5 rounded-2xl overflow-hidden shadow-xl group hover:transform hover:-translate-y-2 transition duration-500">
+                    <div class="h-48 bg-gradient-to-br  relative overflow-hidden flex items-center justify-center">
+                        <img src="Screenshot 2026-04-01 192648.png" alt="">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-bold text-primary mb-2 block">First </span>
+                        <h3 class="text-xl font-bold mb-2">Explane of Unit</h3>
+                        <p class="text-slate-500 dark:text-gray-400 text-sm mb-4 leading-relaxed">Unit 9 Introduction to Web Development.</p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="text-[10px] bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded">Html</span>
+                            <span class="text-[10px] bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded">Css</span>
+                        </div>
+                        <a href="https://yusefmosa63-cmd.github.io/projject-1/" class="text-primary font-bold flex items-center hover:text-secondary transition">
+                            View Project <i class="fa-solid fa-arrow-right ms-2"></i>
+                        </a>Full Online Store
+                    </div>
+                </div>
+
+                <!-- Project Card 2 -->
+                <div class="bg-white dark:bg-slate-900/50 border border-slate-100 dark:border-white/5 rounded-2xl overflow-hidden shadow-xl group hover:transform hover:-translate-y-2 transition duration-500">
+                    <div class="h-48 bg-gradient-to-br  relative overflow-hidden flex items-center justify-center">
+                        <img src="Screenshot 2026-04-01 193334.png" alt="">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-bold text-primary mb-2 block">Second </span>
+                        <h3 class="text-xl font-bold mb-2">Restrant</h3>
+                        <p class="text-slate-500 dark:text-gray-400 text-sm mb-4 leading-relaxed">Welcome To Food Lover Restaurant
+                            Here you can find Most delicacies food in the world.</p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="text-[10px] bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded">Html</span>
+                            <span class="text-[10px] bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded">Css</span>
+                            <span class="text-[10px] bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded">JavaScript</span>
+                        </div>
+                        <a href="https://yusefmosa63-cmd.github.io/project_3/" class="text-primary font-bold flex items-center hover:text-secondary transition">
+                            View Project <i class="fa-solid fa-arrow-right ms-2"></i>
+                        </a>Full Online Store
+                    </div>
+                </div>
+
+                <!-- Project Card 3 -->
+                <div class="bg-white dark:bg-slate-900/50 border border-slate-100 dark:border-white/5 rounded-2xl overflow-hidden shadow-xl group hover:transform hover:-translate-y-2 transition duration-500">
+                    <div class="h-48 bg-gradient-to-br  relative overflow-hidden flex items-center justify-center">
+                        <img src="Screenshot 2026-04-01 193706.png" alt="">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-bold text-primary mb-2 block">Third </span>
+                        <h3 class="text-xl font-bold mb-2">Menu of Pizza</h3>
+                        <p class="text-slate-500 dark:text-gray-400 text-sm mb-4 leading-relaxed">Our Special Menu
+                            Order two and get third for free.</p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="text-[10px] bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded">Html</span>
+                            <span class="text-[10px] bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded">JavaScript</span>
+                        </div>
+                        <a href="https://yusefmosa63-cmd.github.io/projject-1/" class="text-primary font-bold flex items-center hover:text-secondary transition">
+                            View Project <i class="fa-solid fa-arrow-right ms-2"></i>
+                        </a>
+                    </div>
+                </div>
+                <!-- Project Card 4 -->
+                <div class="bg-white dark:bg-slate-900/50 border border-slate-100 dark:border-white/5 rounded-2xl overflow-hidden shadow-xl group hover:transform hover:-translate-y-2 transition duration-500">
+                    <div class="h-48 bg-gradient-to-br  relative overflow-hidden flex items-center justify-center">
+                        <img src="Screenshot 2026-04-01 194241.png" alt="">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-bold text-primary mb-2 block">Forth </span>
+                        <h3 class="text-xl font-bold mb-2">Appexy</h3>
+                        <p class="text-slate-500 dark:text-gray-400 text-sm mb-4 leading-relaxed">Manage Your Activity
+                            With Appexy.</p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="text-[10px] bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded">Html</span>
+                            <span class="text-[10px] bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded">Tailwind</span>
+                        </div>
+                        <a href="https://yusefmosa63-cmd.github.io/project4/" class="text-primary font-bold flex items-center hover:text-secondary transition">
+                            View Project <i class="fa-solid fa-arrow-right ms-2"></i>
+                        </a>
+                    </div>
+                </div>
+                <!-- Project Card 5 -->
+                <div class="bg-white dark:bg-slate-900/50 border border-slate-100 dark:border-white/5 rounded-2xl overflow-hidden shadow-xl group hover:transform hover:-translate-y-2 transition duration-500">
+                    <div class="h-48 bg-gradient-to-br  relative overflow-hidden flex items-center justify-center">
+                        <img src="Screenshot 2026-04-01 194558.png" alt="">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-bold text-primary mb-2 block">Fifth </span>
+                        <h3 class="text-xl font-bold mb-2">Furni Full Online Store</h3>
+                        <p class="text-slate-500 dark:text-gray-400 text-sm mb-4 leading-relaxed">Modern Interior Design Studio.</p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="text-[10px] bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded">Html</span>
+                            <span class="text-[10px] bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded">Css</span>
+                            <span class="text-[10px] bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded">JavaScript</span>
+                            <span class="text-[10px] bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded">Bootstrap</span>
+                        </div>
+                        <a href="https://yusefmosa63-cmd.github.io/Furni/" class="text-primary font-bold flex items-center hover:text-secondary transition">
+                            View Project <i class="fa-solid fa-arrow-right ms-2"></i>
+                        </a>
+                    </div>
+                </div>
+                <!-- Project Card 5 -->
+                <div class="bg-white dark:bg-slate-900/50 border border-slate-100 dark:border-white/5 rounded-2xl overflow-hidden shadow-xl group hover:transform hover:-translate-y-2 transition duration-500">
+                    <div class="h-48 bg-gradient-to-br  relative overflow-hidden flex items-center justify-center">
+                        <img src="Screenshot 2026-04-01 194831.png" alt="">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-bold text-primary mb-2 block">Six </span>
+                        <h3 class="text-xl font-bold mb-2">Restrant online</h3>
+                        <p class="text-slate-500 dark:text-gray-400 text-sm mb-4 leading-relaxed">Welcome To Food Lover Restaurant
+                            Here you can find Most delicacies food in the world.</p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="text-[10px] bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded">Html</span>
+                            <span class="text-[10px] bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded">Css</span>
+                            <span class="text-[10px] bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded">JavaScript</span>
+                            <span class="text-[10px] bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded">Bootstrap</span>
+                        </div>
+                        <a href="file:///Y:/revision%20Med-term/lab-6/lab1.html" class="text-primary font-bold flex items-center hover:text-secondary transition">
+                            View Project <i class="fa-solid fa-arrow-right ms-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-6 bg-slate-50 dark:bg-slate-900/30 relative">
+        <div class="container mx-auto max-w-6xl">
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">Have a project in mind? Let's build it together.</h2>
+                    <p class="text-slate-600 dark:text-gray-400 mb-8 leading-relaxed text-lg">
+                        I am available for freelance, contract-based, or full-time roles. Reach out via my channels or fill the form.
+                    </p>
+                    <div class="space-y-6">
+                        <div class="flex items-center group">
+                            <div class="bg-primary/10 p-4 rounded-xl text-primary me-4 group-hover:bg-primary group-hover:text-white transition duration-300">
+                                <i class="fa-solid fa-envelope text-2xl"></i>
+                            </div>
+                            <div>
+                                <span class="text-sm text-slate-500 dark:text-gray-400 block">Email me at</span>
+                                <span class="font-bold text-lg">youssef@example.com</span>
+                            </div>
+                        </div>
+                        <div class="flex items-center group">
+                            <div class="bg-secondary/10 p-4 rounded-xl text-secondary me-4 group-hover:bg-secondary group-hover:text-white transition duration-300">
+                                <i class="fa-solid fa-phone text-2xl"></i>
+                            </div>
+                            <div>
+                                <span class="text-sm text-slate-500 dark:text-gray-400 block">Call me at</span>
+                                <span class="font-bold text-lg">+20 10 676 320 62</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-effect bg-white dark:bg-slate-900 p-8 rounded-2xl shadow-2xl border border-slate-100 dark:border-white/5">
+                    <form action="#" class="space-y-4">
+                        <div>
+                            <label class="block text-sm font-bold mb-2">Full Name</label>
+                            <input type="text" placeholder="your name" class="w-full bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-white/10 focus:border-primary focus:outline-none p-4 rounded-xl transition">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold mb-2">Email Address</label>
+                            <input type="email" placeholder="example@gmail.com" class="w-full bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-white/10 focus:border-primary focus:outline-none p-4 rounded-xl transition">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold mb-2">Project Details</label>
+                            <textarea rows="4" placeholder="Tell me about your project..." class="w-full bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-white/10 focus:border-primary focus:outline-none p-4 rounded-xl resize-none transition"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-primary hover:bg-indigo-700 text-white font-bold py-4 rounded-xl transition duration-300 shadow-lg transform hover:-translate-y-1">
+                             Send Message <i class="fa-solid fa-paper-plane ms-2"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="py-12 text-center border-t border-slate-100 dark:border-white/5 bg-white dark:bg-darker">
+        <div class="container mx-auto px-6">
+            <p class="text-slate-500 dark:text-gray-500 mb-8 max-w-md mx-auto leading-relaxed text-sm">
+                Copyright © 2026 All rights reserved | designed by youssef Mousa
+            </p>
+            <div class="flex justify-center space-x-6 text-2xl">
+                <a href="#" class="text-slate-400 hover:text-primary transition transform hover:scale-125"><i class="fa-brands fa-github"></i></a>
+                <a href="#" class="text-slate-400 hover:text-primary transition transform hover:scale-125"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#" class="text-slate-400 hover:text-primary transition transform hover:scale-125"><i class="fa-brands fa-twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
